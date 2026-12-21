@@ -374,6 +374,79 @@ sup {
   height: 38px;
 }
 
+.evaluation-section {
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.evaluation-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.evaluation-scroll:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+.evaluation-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.evaluation-table-breakdown {
+  min-width: 620px;
+}
+
+.evaluation-table caption {
+  padding: 14px 16px;
+  color: var(--green-dark);
+  font-weight: 700;
+  text-align: left;
+}
+
+.evaluation-table th,
+.evaluation-table td {
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+}
+
+.evaluation-table th[scope="row"],
+.evaluation-table th[rowspan],
+.evaluation-table:not(.evaluation-table-breakdown) th:first-child {
+  text-align: left;
+}
+
+.evaluation-table th[colspan] {
+  text-align: center;
+}
+
+.evaluation-table thead {
+  background: var(--green-soft);
+}
+
+.evaluation-table td {
+  white-space: nowrap;
+}
+
+.evaluation-table tbody th {
+  font-weight: 550;
+}
+
+.evaluation-table tbody tr:nth-child(even) {
+  background: #f7faf8;
+}
+
+.evaluation-note {
+  margin: 12px 0 32px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
@@ -468,6 +541,10 @@ sup {
     width: 100%;
   }
 
+  .evaluation-table th,
+  .evaluation-table td {
+    padding: 8px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
